@@ -1,5 +1,9 @@
 # FerroStore (`fl-store`)
 
+<p align="center">
+  <img src="docs/assets/ferrostore-hero.jpg" alt="FerroStore storage engine illustration" width="100%" />
+</p>
+
 **A single-file embedded store: JSON documents with BM25 search, a durable message queue (FerroMQ), columnar tables, and HNSW vector and hybrid search, all in one `.fls` file or entirely in memory, optionally served over a Unix socket, `ws://` or `wss://`, with a `ferrostore` command-line tool.**
 
 FerroStore is an independent sub-product of the [FerroLoop](https://github.com/Artificial-Humanity/FerroLoop) suite. It can be used standalone as a Rust library, the `fl-store` crate. `FerroStore` also implements FerroLoop's `fl-core` store traits, so FerroLoop can use it as a storage backend. The file format and the wire protocol are specified in [docs/ferrostore-spec.md](docs/ferrostore-spec.md); this README is the overview, and the spec is the authority.
